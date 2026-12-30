@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    width: 55%;
+}
+
+button {
+    padding: 10px;
+    background-color: #087bc1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+li {
+    margin: 10px;
+    padding: 10px;
+    background-color: white;
+}
+
+.deleteBtn {
+    margin-left: 15px;
+    background-color: red;
+}
